@@ -1,0 +1,23 @@
+name: Mono
+options:
+  bundleIdPrefix: com.akshat
+targets:
+  Mono:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: .
+        includes: ["*.swift"]
+    settings:
+      base:
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Pure BnW
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSCameraUsageDescription: Mono uses the camera to take photos.
+        NSPhotoLibraryAddUsageDescription: Mono saves your photos to your library.
